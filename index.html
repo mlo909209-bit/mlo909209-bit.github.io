@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liste de Tâches</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+<img src="logo.png" alt="Logo" class="logo">
+<h1 class="animated-title">Liste de Tâches 📝</h1>
+
+    <input type="text" id="taskInput" placeholder="Ajouter une nouvelle tâche">
+
+    <select id="prioritySelect">
+      <option value="low">Faible</option>
+      <option value="medium">Moyenne</option>
+      <option value="high">Haute</option>
+    </select>
+
+    <button id="addTaskBtn">Ajouter</button>
+    <button id="clearAllBtn">Supprimer tout</button>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
